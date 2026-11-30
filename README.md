@@ -6,7 +6,7 @@ In the EU Emissions Trading System (ETS), power plants and factories need one al
 
 I wanted to know: who actually pays, and who actually cuts emissions?
 
-**Why it matters:** free allocation is being phased out between 2026 and 2034 as the EU's Carbon Border Adjustment Mechanism (CBAM) phases in. Knowing which sectors were shielded, and how much they cut, shows where the carbon price has barely bitten so far.
+**Why it matters:** under current rules, free allocation is phased out between 2026 and 2034 as the EU's Carbon Border Adjustment Mechanism (CBAM) phases in, and the Commission's July 2026 ETS review proposes to slow that down. Knowing which sectors were shielded, and how much they cut, shows where the carbon price has barely bitten so far.
 
 ## Questions
 1. How did emissions change from 2013 to 2024, in Germany and in the EU-27?
