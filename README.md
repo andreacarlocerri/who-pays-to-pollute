@@ -1,10 +1,12 @@
 # Who Pays to Pollute? The EU Emissions Trading System, 2013-2024
 
-Final project for the Ironhack Data Analytics bootcamp (Berlin, 2026).
+Personal project, November 2026 · Python, pandas, Matplotlib, Streamlit · Data: European Environment Agency
 
 In the EU Emissions Trading System (ETS), power plants and factories need one allowance for every tonne of CO2 they emit. Power plants have to buy almost all of their allowances. Heavy industry gets most of them for free, so it isn't undercut by imports from countries without a carbon price.
 
 I wanted to know: who actually pays, and who actually cuts emissions?
+
+**Why it matters:** free allocation is being phased out between 2026 and 2034 as the EU's Carbon Border Adjustment Mechanism (CBAM) phases in. Knowing which sectors were shielded, and how much they cut, shows where the carbon price has barely bitten so far.
 
 ## Questions
 1. How did emissions change from 2013 to 2024, in Germany and in the EU-27?
@@ -29,7 +31,7 @@ Added up over 2013-2024 this is the biggest surplus of any country and sector in
 ![Top surpluses](images/3_surplus_top10.png)
 
 **Sectors that got more for free tended to cut less.**
-Over 90 country/sector pairs the correlation is 0.32 (moderate). This doesn't prove cause: industry also has fewer low-carbon options than power plants.
+Over 90 country/sector pairs the correlation is moderate and statistically significant (Pearson r = 0.32, p = 0.002; Spearman rho = 0.30). This doesn't prove cause: industry also has fewer low-carbon options than power plants.
 
 ![Free share vs change](images/4_free_vs_change.png)
 
@@ -50,6 +52,7 @@ European Environment Agency (EEA), EU ETS data from the Union Registry, by count
 - "Power" = combustion of fuels, which also includes boilers in factories. "Industry" = all other activities, in 4 groups.
 - EU-27 = the 27 member states added up (UK not included).
 - My totals match the EEA's own totals for Germany and the EU-27 in every year.
+- Part of the metals surplus is an accounting effect: steelworks receive free allowances for their waste gases, which are often burned in power plants, where the emissions are reported under combustion. The metals surplus is therefore an upper bound.
 - Sector level, not individual plants. Correlation, not causation.
 
 ## Files
